@@ -13,7 +13,7 @@ Software & Design Engineer based in Indonesia. Shipping full-stack web, mobile, 
 
 #### Technical Stack
 
-- **Languages:** TypeScript · JavaScript · Go · Python · Dart · SQL · PHP · C++ · Java · Bash
+- **Languages:** TypeScript · JavaScript · Rust · Go · Python · Dart · SQL · PHP · Bash
 - **Web & Design:** Next.js · React · Vue · Tailwind CSS · Motion · GSAP · Anime.js · WebGL / GLSL · Redux · Figma
 - **Mobile & Desktop:** Flutter · React Native · Expo · Electron · iOS · Android · macOS · Windows
 - **Backend & APIs:** Node.js · Bun · Express · NestJS · FastAPI · Django · Laravel · GraphQL · REST
