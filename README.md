@@ -1,137 +1,40 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://sapdev.dev/brand/sapdev-mark-white.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://sapdev.dev/brand/sapdev-mark-black.svg" />
+  <img src="https://sapdev.dev/brand/sapdev-mark-black.svg" width="38" height="38" alt="SapDev" />
+</picture>
 
-<!-- Hero Typing SVG -->
-<a href="https://github.com/Rizkysap-Dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Rizky+Saputra;Multi-Platform+Polyglot+Engineer;Full+Stack%2C+Mobile+%26+AI+Systems+Architect;Creator+of+SkillGuard;Building+Enterprise-Grade+Solutions" alt="Typing SVG" />
-</a>
+# Rizky Saputra — SapDev
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platforms-Web_•_Mobile_•_Cloud_•_AI-58a6ff?style=flat-square" alt="Platforms" />
-  <img src="https://img.shields.io/badge/Architecture-Full_Spectrum_Engineer-blueviolet?style=flat-square" alt="Architecture" />
-  <img src="https://img.shields.io/badge/Open_Source-Active_Maintainer-238636?style=flat-square" alt="Open Source" />
-</p>
+Software & Design Engineer based in Indonesia. I design and ship full-stack web, mobile, and desktop software, open-source AI agent tooling, and tactile interfaces.
 
-<p align="center">
-  <a href="https://www.x.com/SapDevv/"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.youtube.com/@Sap-dev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.instagram.com/rizkysap_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
-
-</div>
+[sapdev.dev](https://sapdev.dev) · [Resume (PDF)](https://sapdev.dev/resume/SapDev-CV.pdf) · [X (@SapDevv)](https://www.x.com/SapDevv/) · [YouTube](https://www.youtube.com/@Sap-dev) · [hello@sapdev.dev](mailto:hello@sapdev.dev)
 
 ---
 
-### 🛡️ Flagship Open Source: [SkillGuard](https://github.com/Rizkysap-Dev/skillguard)
+### Selected Open Source
 
-> **Deterministic, zero-LLM test runner and security harness for AI agent skills and MCP (Model Context Protocol) tools.**
-
-<div align="center">
-  <a href="https://github.com/Rizkysap-Dev/skillguard/stargazers">
-    <img src="https://img.shields.io/github/stars/Rizkysap-Dev/skillguard?style=social" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/Rizkysap-Dev/skillguard/releases">
-    <img src="https://img.shields.io/github/v/release/Rizkysap-Dev/skillguard?color=58a6ff" alt="Latest Release" />
-  </a>
-  <img src="https://img.shields.io/badge/tests-72%20passed-brightgreen.svg" alt="Tests" />
-  <img src="https://img.shields.io/badge/LLM%20Cost-%240.00-brightgreen.svg" alt="Cost" />
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License" />
-</div>
-
-<br/>
-
-<table>
-  <tr>
-    <td width="65%">
-      <h4>Core Architecture & Capabilities:</h4>
-      <ul>
-        <li>⚡ <strong>Zero Token Burn:</strong> Evaluates tool schemas and agent behavior deterministically without paid API quotas.</li>
-        <li>🔒 <strong>Security Verification:</strong> Intercepts unauthorized shell execution, path traversal, and sensitive credential leaks.</li>
-        <li>🚀 <strong>Ultra Fast:</strong> 72 deterministic unit & integration tests run in under 400ms.</li>
-        <li>📦 <strong>CLI Ready:</strong> Run directly via <code>npx skillguard test</code>.</li>
-      </ul>
-      <p>⭐ <em>Check out and star the project:</em> <strong><a href="https://github.com/Rizkysap-Dev/skillguard">github.com/Rizkysap-Dev/skillguard</a></strong></p>
-    </td>
-    <td width="35%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rizkysap-Dev&repo=skillguard&theme=tokyonight&hide_border=true" alt="SkillGuard Pin" />
-    </td>
-  </tr>
-</table>
+| Project | Summary | Stack | License |
+| :--- | :--- | :--- | :--- |
+| **[SapBot](https://github.com/Rizkysap-Dev/SapBot)**<br/>[Case study](https://sapdev.dev/work/sapbot-automation) | Self-hosted, local-first AI agent workspace across 5 platforms & 23 LLM providers (`SQLite WAL`, `AES-256-GCM`, 864 tests) | TypeScript · Electron · Expo · Docker | AGPL-3.0 + Commercial |
+| **[SapCode](https://github.com/Rizkysap-Dev/SapCode)**<br/>[Case study](https://sapdev.dev/work/sapcode-studio) | Multi-agent desktop coding IDE with detached Core daemon, native Rust PTY, isolated Git worktrees & HTTP 429 failover | Electron · React · TypeScript · Rust | Apache-2.0 |
+| **[SkillGuard](https://github.com/Rizkysap-Dev/skillguard)**<br/>[Case study](https://sapdev.dev/work/skillguard) | Zero-dependency deterministic static security scanner, test runner & MCP server for AI agent `SKILL.md` manifests (`SARIF v2.1.0`) | TypeScript · Node.js · MCP | MIT |
+| **[sapdev-skills](https://github.com/Rizkysap-Dev/sapdev-skills)**<br/>[Skill Registry](https://sapdev.dev/skills) | Curated, SkillGuard-verified registry of production AI agent skills (`SKILL.md`) for Antigravity, Claude, Cursor & SapBot | SKILL.md · CI | MIT |
 
 ---
 
-### 🚀 Full-Spectrum Engineering Mastery
+### Core Stack
 
-<table>
-  <thead>
-    <tr>
-      <th width="28%" align="left">Ecosystem</th>
-      <th width="72%" align="left">Technologies & Architecture</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>🤖 AI & Agent Systems</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Anthropic_MCP-191919?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
-        <img src="https://img.shields.io/badge/Autonomous_Agents-58A6FF?style=flat-square" alt="Agents" />
-        <img src="https://img.shields.io/badge/SkillGuard_Harness-238636?style=flat-square" alt="SkillGuard" />
-        <img src="https://img.shields.io/badge/Prompt_Engineering-orange?style=flat-square" alt="Prompt" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>📱 Mobile Platforms</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=flutter,dart,react,androidstudio,apple" alt="Mobile Stack" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>💻 Core Languages</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=ts,js,py,go,php,cpp,java,bash" alt="Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>⚡ Web & Frontend</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind,bootstrap,redux,html,css" alt="Frontend Stack" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>⚙️ Backend & Frameworks</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django,laravel,graphql" alt="Backend Stack" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>🗄️ Database & Storage</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,prisma,supabase,firebase" alt="Database Stack" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>☁️ DevOps, Cloud & Tools</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,vercel,nginx,git,github,postman,linux" alt="DevOps and Cloud" />
-      </td>
-    </tr>
-  </tbody>
-</table>
+- **Languages:** TypeScript, JavaScript, Go, Python, Dart, SQL
+- **Frontend & Apps:** Next.js, React, Tailwind CSS, Flutter, React Native, Electron, Motion, GSAP, WebGL
+- **Backend & Data:** Node.js, Express, NestJS, FastAPI, PostgreSQL, SQLite, Redis, Prisma, Supabase
+- **Infrastructure:** Docker, Linux, GitHub Actions, Cloudflare, Vercel, AWS, Google Cloud
+- **AI Tooling:** MCP Servers, Agent Skills (`SKILL.md`), Multi-LLM Orchestration, Ollama
 
 ---
 
-### 📊 Real-Time GitHub Engineering Analytics
+### Work & Inquiries
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rizkysap-Dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/?username=Rizkysap-Dev&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-</div>
+Open to software & design engineering roles, select direct client engagements, and commercial licensing inquiries for **SapBot** ([licensing@sapdev.dev](mailto:licensing@sapdev.dev)).
 
-<div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rizkysap-Dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="60%" />
-</div>
-
----
-
-<div align="center">
-  <sub>Engineered with precision across Web, Mobile, Cloud & AI. © Rizky Saputra</sub>
-</div>
+Start a conversation at **[sapdev.dev/contact](https://sapdev.dev/contact)** or reach out at **[hello@sapdev.dev](mailto:hello@sapdev.dev)**.
