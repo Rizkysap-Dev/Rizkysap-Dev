@@ -1,48 +1,18 @@
-<div align="center">
+### Rizky Saputra (SapDev)
 
-<a href="https://sapdev.dev">
-  <img src="https://sapdev.dev/brand/github/github-hero.png" alt="Rizky Saputra — SapDev" width="100%" />
-</a>
+Software & Design Engineer based in Indonesia. Building web, mobile, and desktop applications, open-source AI agent tools, and clean interfaces.
 
-<p>
-  <a href="https://sapdev.dev"><strong>sapdev.dev</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://sapdev.dev/work">Work</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://sapdev.dev/skills">AI Skills</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://sapdev.dev/craft">Craft</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://sapdev.dev/resume/SapDev-CV.pdf">Resume (PDF)</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.x.com/SapDevv/">X (@SapDevv)</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@Sap-dev">YouTube</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:hello@sapdev.dev">hello@sapdev.dev</a>
-</p>
+#### Selected Work
 
-<a href="https://github.com/Rizkysap-Dev/SapBot">
-  <img src="https://sapdev.dev/brand/github/github-project-sapbot.png" alt="SapBot — Self-hosted local-first AI agent workspace" width="100%" />
-</a>
+- **[SapBot](https://github.com/Rizkysap-Dev/SapBot)** — Self-hosted, local-first AI agent workspace across 5 platforms and 23 LLM providers. (`AGPL-3.0 + Commercial`) · [Case study](https://sapdev.dev/work/sapbot-automation)
+- **[SapCode](https://github.com/Rizkysap-Dev/SapCode)** — Multi-agent desktop coding IDE with a detached Core daemon, native Rust PTY, and HTTP 429 failover. (`Apache-2.0`) · [Case study](https://sapdev.dev/work/sapcode-studio)
+- **[SkillGuard](https://github.com/Rizkysap-Dev/skillguard)** — Zero-dependency static security scanner, test runner, and MCP server for AI agent `SKILL.md` manifests. (`MIT`) · [Case study](https://sapdev.dev/work/skillguard)
+- **[sapdev-skills](https://github.com/Rizkysap-Dev/sapdev-skills)** — Verified registry of open-source AI agent skills (`SKILL.md`). (`MIT`) · [Registry](https://sapdev.dev/skills)
 
-<a href="https://github.com/Rizkysap-Dev/SapCode">
-  <img src="https://sapdev.dev/brand/github/github-project-sapcode.png" alt="SapCode — Multi-agent desktop coding IDE" width="100%" />
-</a>
+#### Stack
 
-<a href="https://github.com/Rizkysap-Dev/skillguard">
-  <img src="https://sapdev.dev/brand/github/github-project-skillguard.png" alt="SkillGuard — Zero-dependency AI agent skill security scanner and MCP server" width="100%" />
-</a>
+TypeScript · JavaScript · Go · Python · Dart · Next.js · React · Tailwind CSS · Flutter · Electron · Node.js · PostgreSQL · SQLite · Docker · Cloudflare · Vercel · MCP
 
-<a href="https://sapdev.dev/skills">
-  <img src="https://sapdev.dev/brand/github/github-footer-bento.png" alt="sapdev-skills registry and Core Technical Stack" width="100%" />
-</a>
+#### Links
 
-<p>
-  <sub>
-    Open to software &amp; design engineering roles, direct client projects, and <strong>SapBot</strong> commercial licensing (<a href="mailto:licensing@sapdev.dev">licensing@sapdev.dev</a>).<br />
-    Start a conversation at <a href="https://sapdev.dev/contact">sapdev.dev/contact</a> or <a href="mailto:hello@sapdev.dev">hello@sapdev.dev</a>.
-  </sub>
-</p>
-
-</div>
+[sapdev.dev](https://sapdev.dev) · [Resume](https://sapdev.dev/resume/SapDev-CV.pdf) · [X](https://www.x.com/SapDevv/) · [YouTube](https://www.youtube.com/@Sap-dev) · [hello@sapdev.dev](mailto:hello@sapdev.dev)
